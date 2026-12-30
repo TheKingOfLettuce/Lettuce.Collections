@@ -6,7 +6,7 @@ on:
     paths:
       - '**.cs'
       - '**.csproj'
-      - '**.slnx'
+      - '**.sln'
 
 jobs:
   build:

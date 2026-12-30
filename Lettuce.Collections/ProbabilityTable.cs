@@ -87,8 +87,9 @@ public class ProbabilityTable<T> where T : notnull {
     /// </summary>
     /// <param name="weightRoll">the weight to use when fetching a random item</param>
     /// <returns>A random item in the map at that weight</returns>
-    /// <remarks>if the weight roll is exactly the total weight, we will return the last one scene</remarks>
-    /// <exception cref="ArgumentException">throws if no items, invalid weight roll, or if the weight roll is higher than the total weight of the table</exception>
+    /// <remarks>if the weight roll is exactly the total weight, we will return the last one seen</remarks>
+    /// <exception cref="ArgumentException">throws if invalid weight roll, or if the weight roll is higher than the total weight of the table</exception>
+    /// <exception cref="InvalidOperationException">throws if no items are in the table</exception>
     public T GetRandomItem(float weightRoll) {
         if (_weights.Count == 0) {
             throw new InvalidOperationException("There are no items in probability table");
