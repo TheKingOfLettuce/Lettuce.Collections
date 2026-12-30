@@ -27,8 +27,8 @@ A collection of items that have associated weights, allowing for random item sel
 ProbabilityTable<string> names = new ProbabilityTable<string>();
 names.AddItem("Common", 10);
 names.AddItem("Uncommon", 1);
-names.AddItem("Rare", .1);
-names.AddItem("Really Rare", .01);
+names.AddItem("Rare", .1f);
+names.AddItem("Really Rare", .01f);
 
 names.GetRandomItem();
 // for deterministic selections, or if you have your own RNG implementation that produces RANDOM_FLOAT (0.0 - 1.0)
